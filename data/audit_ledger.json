@@ -1,0 +1,234 @@
+[
+  {
+    "sequence_id": 1,
+    "timestamp": "2026-10-15T07:56:50.760292+00:00",
+    "event_type": "FILE_INGESTION",
+    "details": {
+      "file_path": "data\\sample_finances.xlsx",
+      "file_size_bytes": 9111,
+      "sheets_mapped": {
+        "actuals": "Actuals",
+        "budget": "Budget",
+        "cash": "Cash",
+        "headcount": "Headcount"
+      },
+      "periods_detected": [
+        "2024-01",
+        "2024-02",
+        "2024-03"
+      ],
+      "transaction_count": 22,
+      "budget_entry_count": 12,
+      "headcount_roster_count": 12
+    },
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "event_hash": "5430f8feb6541e970a7ace4447d7e8c72b8c05e8a9b3aa21bbb5de83467f6377"
+  },
+  {
+    "sequence_id": 2,
+    "timestamp": "2026-10-15T07:56:50.766388+00:00",
+    "event_type": "CALCULATION_EXECUTED",
+    "details": {
+      "period": "2024-03",
+      "gross_burn": 275000.0,
+      "net_burn": 275000.0,
+      "runway_months": 5.04,
+      "loaded_monthly_headcount": 173000.0,
+      "total_budget_variance": 48000.0,
+      "assumptions": {
+        "benefits_multiplier": 0.2,
+        "rolling_window_months": 3,
+        "currency_symbol": "$",
+        "calculation_method": "Deterministic Python Decimal Arithmetic (GAAP-aligned)"
+      }
+    },
+    "previous_hash": "5430f8feb6541e970a7ace4447d7e8c72b8c05e8a9b3aa21bbb5de83467f6377",
+    "event_hash": "2e1ebebc229dba758f1edfc593b057c1c09a0578080c827bc20c2cc537d5cf08"
+  },
+  {
+    "sequence_id": 3,
+    "timestamp": "2026-10-15T07:56:50.767732+00:00",
+    "event_type": "ALERT_TRIGGERED",
+    "details": {
+      "id": "RUNWAY-CRIT-2024-03",
+      "category": "RUNWAY",
+      "severity": "CRITICAL",
+      "title": "Critical Runway Depletion",
+      "message": "At current net burn, cash reserves of $1,385,000.00 will be exhausted in 5.0 months, breaching the critical 6.0-month threshold.",
+      "metric_name": "runway_months_point_in_time",
+      "metric_value": "5.0 months",
+      "threshold": "<= 6.0 months",
+      "target_entity": null,
+      "recommended_action": "Freeze non-essential expenditures immediately and trigger emergency financing or restructuring discussions."
+    },
+    "previous_hash": "2e1ebebc229dba758f1edfc593b057c1c09a0578080c827bc20c2cc537d5cf08",
+    "event_hash": "aee58099eaae4e936c1eda65f4b3fd71f0ced3c5b691de95f79e87350f50cbb5"
+  },
+  {
+    "sequence_id": 4,
+    "timestamp": "2026-10-15T07:56:50.768757+00:00",
+    "event_type": "ALERT_TRIGGERED",
+    "details": {
+      "id": "VAR-DEPT-CRIT-Engineering-2024-03",
+      "category": "BUDGET_VARIANCE",
+      "severity": "CRITICAL",
+      "title": "Severe Department Budget Overrun: Engineering",
+      "message": "Engineering exceeded its allocated budget by $40,800.00 (+34.0%), breaching critical limits (20% / $25,000).",
+      "metric_name": "department_variance",
+      "metric_value": "+$40,800.00 (+34.0%)",
+      "threshold": ">= +20% and >= $25,000",
+      "target_entity": "Engineering",
+      "recommended_action": "Mandate an immediate line-item expenditure audit for Engineering leadership."
+    },
+    "previous_hash": "aee58099eaae4e936c1eda65f4b3fd71f0ced3c5b691de95f79e87350f50cbb5",
+    "event_hash": "08e5a808c0401eac63d3fb5ad9b9a0fc43c37a30a64df2fcb6c2bb921d9cbe55"
+  },
+  {
+    "sequence_id": 5,
+    "timestamp": "2026-10-15T07:56:50.769743+00:00",
+    "event_type": "ALERT_TRIGGERED",
+    "details": {
+      "id": "BURN-ACCEL-CRIT-2024-03",
+      "category": "BURN_ACCELERATION",
+      "severity": "CRITICAL",
+      "title": "Severe Month-over-Month Burn Acceleration",
+      "message": "Net burn surged by +30.7% compared to the prior period.",
+      "metric_name": "mom_net_burn_change_pct",
+      "metric_value": "+30.7%",
+      "threshold": ">= +30%",
+      "target_entity": null,
+      "recommended_action": "Investigate unplanned cash disbursements and reconcile sudden expense increases."
+    },
+    "previous_hash": "08e5a808c0401eac63d3fb5ad9b9a0fc43c37a30a64df2fcb6c2bb921d9cbe55",
+    "event_hash": "4b7597dfef9d0345694bd0bba3e4e00955582a4b29412baec7bba51318b3fa7c"
+  },
+  {
+    "sequence_id": 6,
+    "timestamp": "2026-10-15T07:56:50.798776+00:00",
+    "event_type": "REPORT_GENERATED",
+    "details": {
+      "period": "2024-03",
+      "alerts_count": 3,
+      "json_exported": true,
+      "markdown_exported": true
+    },
+    "previous_hash": "4b7597dfef9d0345694bd0bba3e4e00955582a4b29412baec7bba51318b3fa7c",
+    "event_hash": "a714be8d6874ea3a161a2b8db31f5b092f73f154c34b00a7cf4d4e282e265987"
+  },
+  {
+    "sequence_id": 7,
+    "timestamp": "2026-10-15T08:01:10.720830+00:00",
+    "event_type": "FILE_INGESTION",
+    "details": {
+      "file_path": "data\\sample_finances.xlsx",
+      "file_size_bytes": 9110,
+      "sheets_mapped": {
+        "actuals": "Actuals",
+        "budget": "Budget",
+        "cash": "Cash",
+        "headcount": "Headcount"
+      },
+      "periods_detected": [
+        "2024-01",
+        "2024-02",
+        "2024-03"
+      ],
+      "transaction_count": 22,
+      "budget_entry_count": 12,
+      "headcount_roster_count": 12
+    },
+    "previous_hash": "a714be8d6874ea3a161a2b8db31f5b092f73f154c34b00a7cf4d4e282e265987",
+    "event_hash": "f915fddfdbd75f781c0f8dceb397ee76e319153f182b6f36e6035711cfbb4119"
+  },
+  {
+    "sequence_id": 8,
+    "timestamp": "2026-10-15T08:01:10.722815+00:00",
+    "event_type": "CALCULATION_EXECUTED",
+    "details": {
+      "period": "2024-03",
+      "gross_burn": 275000.0,
+      "net_burn": 275000.0,
+      "runway_months": 5.04,
+      "loaded_monthly_headcount": 173000.0,
+      "total_budget_variance": 48000.0,
+      "assumptions": {
+        "benefits_multiplier": 0.2,
+        "rolling_window_months": 3,
+        "currency_symbol": "$",
+        "calculation_method": "Deterministic Python Decimal Arithmetic (GAAP-aligned)"
+      }
+    },
+    "previous_hash": "f915fddfdbd75f781c0f8dceb397ee76e319153f182b6f36e6035711cfbb4119",
+    "event_hash": "e22001edc7344ca0b46a8c11a9853984438de5e032af0db3212e8576a20c05d0"
+  },
+  {
+    "sequence_id": 9,
+    "timestamp": "2026-10-15T08:01:10.723815+00:00",
+    "event_type": "ALERT_TRIGGERED",
+    "details": {
+      "id": "RUNWAY-CRIT-2024-03",
+      "category": "RUNWAY",
+      "severity": "CRITICAL",
+      "title": "Critical Runway Depletion",
+      "message": "At current net burn, cash reserves of $1,385,000.00 will be exhausted in 5.0 months, breaching the critical 6.0-month threshold.",
+      "metric_name": "runway_months_point_in_time",
+      "metric_value": "5.0 months",
+      "threshold": "<= 6.0 months",
+      "target_entity": null,
+      "recommended_action": "Freeze non-essential expenditures immediately and trigger emergency financing or restructuring discussions."
+    },
+    "previous_hash": "e22001edc7344ca0b46a8c11a9853984438de5e032af0db3212e8576a20c05d0",
+    "event_hash": "ab0417bcee6c5023fc7867398c5259faebe6a8c3a7cd7a53dec5524ef18f850e"
+  },
+  {
+    "sequence_id": 10,
+    "timestamp": "2026-10-15T08:01:10.724814+00:00",
+    "event_type": "ALERT_TRIGGERED",
+    "details": {
+      "id": "VAR-DEPT-CRIT-Engineering-2024-03",
+      "category": "BUDGET_VARIANCE",
+      "severity": "CRITICAL",
+      "title": "Severe Department Budget Overrun: Engineering",
+      "message": "Engineering exceeded its allocated budget by $40,800.00 (+34.0%), breaching critical limits (20% / $25,000).",
+      "metric_name": "department_variance",
+      "metric_value": "+$40,800.00 (+34.0%)",
+      "threshold": ">= +20% and >= $25,000",
+      "target_entity": "Engineering",
+      "recommended_action": "Mandate an immediate line-item expenditure audit for Engineering leadership."
+    },
+    "previous_hash": "ab0417bcee6c5023fc7867398c5259faebe6a8c3a7cd7a53dec5524ef18f850e",
+    "event_hash": "4c8759cbb5a9b4236a176f0aaa095c561b14e991e69b3f7652206d602d4b4001"
+  },
+  {
+    "sequence_id": 11,
+    "timestamp": "2026-10-15T08:01:10.725814+00:00",
+    "event_type": "ALERT_TRIGGERED",
+    "details": {
+      "id": "BURN-ACCEL-CRIT-2024-03",
+      "category": "BURN_ACCELERATION",
+      "severity": "CRITICAL",
+      "title": "Severe Month-over-Month Burn Acceleration",
+      "message": "Net burn surged by +30.7% compared to the prior period.",
+      "metric_name": "mom_net_burn_change_pct",
+      "metric_value": "+30.7%",
+      "threshold": ">= +30%",
+      "target_entity": null,
+      "recommended_action": "Investigate unplanned cash disbursements and reconcile sudden expense increases."
+    },
+    "previous_hash": "4c8759cbb5a9b4236a176f0aaa095c561b14e991e69b3f7652206d602d4b4001",
+    "event_hash": "c4c0eacd2554d9fd49eef3913ce43e2ca57601c79cb5045065e478da31bb8fd2"
+  },
+  {
+    "sequence_id": 12,
+    "timestamp": "2026-10-15T08:01:10.752242+00:00",
+    "event_type": "REPORT_GENERATED",
+    "details": {
+      "period": "2024-03",
+      "alerts_count": 3,
+      "json_exported": true,
+      "markdown_exported": true
+    },
+    "previous_hash": "c4c0eacd2554d9fd49eef3913ce43e2ca57601c79cb5045065e478da31bb8fd2",
+    "event_hash": "6716aa6a2c3776800210181107fa812d7b2ac8810e08bceb470be2e81d603789"
+  }
+]

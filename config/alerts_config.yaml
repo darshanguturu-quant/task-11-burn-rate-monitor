@@ -1,0 +1,28 @@
+# Configurable Financial Alert Rules & Assumptions
+assumptions:
+  benefits_multiplier: 0.20       # 20% loaded payroll multiplier (taxes, benefits, 401k)
+  rolling_window_months: 3        # Number of months for rolling burn calculation
+  currency_symbol: "$"
+
+rules:
+  runway:
+    critical_threshold_months: 6.0
+    warning_threshold_months: 12.0
+    description: "Triggers when remaining liquid cash runway falls below safe operating horizons."
+
+  budget_variance:
+    warning_pct: 10.0             # 10% overrun
+    warning_min_amount: 10000.0   # and at least $10,000 overrun
+    critical_pct: 20.0            # 20% overrun
+    critical_min_amount: 25000.0  # and at least $25,000 overrun
+    description: "Triggers when department or category actual expenditure significantly exceeds budget."
+
+  headcount_concentration:
+    warning_ratio: 0.70           # 70% of gross burn spent on people costs
+    critical_ratio: 0.85          # 85% of gross burn spent on people costs
+    description: "Triggers when payroll and loaded compensation disproportionately dominate operational cash burn."
+
+  burn_acceleration:
+    warning_pct: 15.0             # 15% month-over-month net burn increase
+    critical_pct: 30.0            # 30% month-over-month net burn increase
+    description: "Triggers when monthly net burn spikes faster than projected growth."

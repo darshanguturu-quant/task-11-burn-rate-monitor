@@ -1,0 +1,163 @@
+{
+  "actuals": {
+    "date": [
+      "date",
+      "month",
+      "period",
+      "tx_date",
+      "timestamp",
+      "effective_date"
+    ],
+    "department": [
+      "dept",
+      "department",
+      "cost_center",
+      "team",
+      "division",
+      "dept_name"
+    ],
+    "category": [
+      "category",
+      "expense_type",
+      "account",
+      "line_item",
+      "gl_account",
+      "classification",
+      "type"
+    ],
+    "amount": [
+      "amount",
+      "cost",
+      "spend",
+      "actual_spend",
+      "usd",
+      "value",
+      "expense",
+      "actuals",
+      "total_spend"
+    ],
+    "description": [
+      "description",
+      "vendor",
+      "notes",
+      "memo",
+      "details",
+      "payee"
+    ]
+  },
+  "budget": {
+    "department": [
+      "dept",
+      "department",
+      "cost_center",
+      "team",
+      "division"
+    ],
+    "category": [
+      "category",
+      "expense_type",
+      "account",
+      "line_item",
+      "gl_account"
+    ],
+    "budget_amount": [
+      "budget",
+      "budget_amount",
+      "planned",
+      "forecast",
+      "target",
+      "allocated",
+      "plan"
+    ],
+    "period": [
+      "period",
+      "month",
+      "quarter",
+      "date",
+      "year"
+    ]
+  },
+  "cash": {
+    "period": [
+      "period",
+      "month",
+      "date",
+      "as_of_date"
+    ],
+    "cash_balance": [
+      "cash_balance",
+      "balance",
+      "ending_cash",
+      "liquid_cash",
+      "bank_balance",
+      "closing_balance",
+      "amount",
+      "ending_cash_balance"
+    ],
+    "inflows": [
+      "inflows",
+      "revenue",
+      "receipts",
+      "cash_in",
+      "collections"
+    ],
+    "outflows": [
+      "outflows",
+      "disbursements",
+      "cash_out",
+      "total_burn",
+      "expenses",
+      "cash_outflows",
+      "cash_inflows"
+    ]
+  },
+  "headcount": {
+    "employee_id": [
+      "employee_id",
+      "emp_id",
+      "id",
+      "staff_id"
+    ],
+    "name": [
+      "name",
+      "employee_name",
+      "full_name",
+      "employee"
+    ],
+    "department": [
+      "dept",
+      "department",
+      "cost_center",
+      "team",
+      "group"
+    ],
+    "role": [
+      "role",
+      "title",
+      "position",
+      "job_title"
+    ],
+    "salary": [
+      "salary",
+      "base_pay",
+      "annual_comp",
+      "wages",
+      "base_salary",
+      "annual_salary",
+      "compensation"
+    ],
+    "start_date": [
+      "start_date",
+      "hire_date",
+      "join_date",
+      "effective_date"
+    ],
+    "status": [
+      "status",
+      "employment_status",
+      "state",
+      "active_status",
+      "type"
+    ]
+  }
+}

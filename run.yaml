@@ -4,16 +4,14 @@
 
 setup_commands:
   - "pip install -r requirements.txt"
-  # - add every other setup step here, in order (env vars, downloads, etc.)
 
 run_commands:
   - "python src/main.py --help"
-  # - the real command(s) that actually run your solution
+  - "python src/main.py sample-data"
+  - "python src/main.py analyze --export-json reports/burn_rate_report.json --export-md reports/burn_rate_report.md"
+  - "python src/main.py verify-audit"
 
-test_commands: []
-  # optional -- commands that run your own tests/checks, if you have any
+test_commands:
+  - "pytest tests/ -v"
 
-notes: ""
-  # anything we should know before running this (e.g. "needs a GPU",
-  # "takes about 10 minutes", "expects a sample dataset already present
-  # under data/, see docs/ for where to get it")
+notes: "The solution executes a 100% deterministic financial arithmetic engine and uses a thin LLM layer (claude -p via CLAUDE_KEY) strictly for semantic column mapping and narrative drafting with complete deterministic fallback when offline or without CLAUDE_KEY."
